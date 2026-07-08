@@ -1,7 +1,7 @@
 /* Definições Gerais */
 body {
     font-family: monospace;
-    background-color: #fffbdf; 
+    background-color: #fffbdf; /* Amarelo Manteiga */
     color: #333333;
     margin: 0;
     padding: 0;
@@ -11,17 +11,17 @@ body {
 /* Container Centralizado */
 div.card-principal {
     max-width: 650px;
-    margin: 60px auto;
+    margin: 40px auto;
     padding: 30px;
-    background-color: #ffffff; 
-    border: 2px solid #ffdeeb; 
+    background-color: #ffffff; /* Branco */
+    border: 2px solid #ffdeeb; /* Borda Rosa Bebê */
     border-radius: 4px;
 }
 
 /* Cabeçalho */
 div.cabecalho {
     text-align: center;
-    background-color: #ffdeeb; 
+    background-color: #ffdeeb; /* Rosa Bebê */
     padding: 20px;
     margin-bottom: 25px;
 }
@@ -36,19 +36,20 @@ h2 {
     font-size: 1.3rem;
     color: #222222;
     margin-top: 0;
-    border-bottom: 2px solid #fffbdf; 
+    border-bottom: 2px solid #fffbdf; /* Detalhe Amarelo Manteiga */
     padding-bottom: 5px;
 }
 
 /* Textos e Blocos */
 div.bloco-texto {
-    margin-bottom: 25px;
+    margin-bottom: 30px;
 }
 
 p {
     font-size: 1rem;
-    line-height: 1.5;
+    line-height: 1.6;
     margin: 0 0 15px 0;
+    text-align: justify;
 }
 
 /* Lista Objetiva */
@@ -59,10 +60,11 @@ ul {
 }
 
 li {
-    background-color: #fbef98; 
-    margin-bottom: 8px;
-    padding: 10px;
-    border-left: 4px solid #ffcbe0; 
+    background-color: #fffbdf; /* Amarelo Manteiga */
+    margin-bottom: 10px;
+    padding: 12px;
+    border-left: 4px solid #ffdeeb; /* Detalhe Rosa Bebê */
+    line-height: 1.4;
 }
 
 /* Rodapé e Links */
@@ -75,13 +77,13 @@ div.rodape {
 
 a {
     color: #222222;
-    background-color: #ffdeeb; 
+    background-color: #ffdeeb; /* Rosa Bebê */
     padding: 4px 8px;
     text-decoration: none;
     font-weight: bold;
 }
 
 a:hover {
-    background-color: #fff39a; 
-    outline: 1px solid #ffb3d1;
+    background-color: #fffbdf; /* Inverte para Amarelo Manteiga no Hover */
+    outline: 1px solid #ffdeeb;
 }
