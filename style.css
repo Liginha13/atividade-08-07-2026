@@ -87,16 +87,3 @@ a:hover {
     background-color: #fffbdf; 
     outline: 1px solid #ffdeeb;
 }
-
-footer{
-    footer {
-  display: flex;
-  flex-direction: column; 
-  align-items: center;    
-  justify-content: center;
-  text-align: center;  
-  padding: 20px;
-  color: #222222;   
-}
-
-}
