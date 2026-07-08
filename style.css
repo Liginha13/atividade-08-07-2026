@@ -1,7 +1,7 @@
 /* Definições Gerais */
 body {
     font-family: monospace;
-    background-color: #fffbdf; /* Amarelo Manteiga */
+    background-color: #fffbdf; 
     color: #333333;
     margin: 0;
     padding: 0;
@@ -13,15 +13,15 @@ div.card-principal {
     max-width: 650px;
     margin: 40px auto;
     padding: 30px;
-    background-color: #ffffff; /* Branco */
-    border: 2px solid #ffdeeb; /* Borda Rosa Bebê */
+    background-color: #ffffff; 
+    border: 2px solid #ffdeeb; 
     border-radius: 4px;
 }
 
 /* Cabeçalho */
 div.cabecalho {
     text-align: center;
-    background-color: #ffdeeb; /* Rosa Bebê */
+    background-color: #ffdeeb; 
     padding: 20px;
     margin-bottom: 25px;
 }
@@ -36,7 +36,7 @@ h2 {
     font-size: 1.3rem;
     color: #222222;
     margin-top: 0;
-    border-bottom: 2px solid #fffbdf; /* Detalhe Amarelo Manteiga */
+    border-bottom: 2px solid #fffbdf; 
     padding-bottom: 5px;
 }
 
@@ -60,10 +60,10 @@ ul {
 }
 
 li {
-    background-color: #fffbdf; /* Amarelo Manteiga */
+    background-color: #fffbdf; 
     margin-bottom: 10px;
     padding: 12px;
-    border-left: 4px solid #ffdeeb; /* Detalhe Rosa Bebê */
+    border-left: 4px solid #ffdeeb; 
     line-height: 1.4;
 }
 
@@ -77,13 +77,13 @@ div.rodape {
 
 a {
     color: #222222;
-    background-color: #ffdeeb; /* Rosa Bebê */
+    background-color: #ffdeeb; 
     padding: 4px 8px;
     text-decoration: none;
     font-weight: bold;
 }
 
 a:hover {
-    background-color: #fffbdf; /* Inverte para Amarelo Manteiga no Hover */
+    background-color: #fffbdf; 
     outline: 1px solid #ffdeeb;
 }
